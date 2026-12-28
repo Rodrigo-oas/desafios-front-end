@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular gorgeta/div Conta</title>
+    <link rel="stylesheet" href="calculargorje.css">
+</head>
+<body>
+    <header>
+        <h1>Divisor de Conta</h1>
+        <p>Este site Calcula gorgeta e divide contas</p>
+    </header>
+    <main>
+        <section>
+        <form>
+            <div>
+                <label for="valortconta">Valor total da Conta</label>
+                <input type="number" id="valortconta" step="0.01" required>
+            </div>
+            <div>
+                <label for="quantidade">Quantidade de pessoas</label>
+                <input type="number" id="quantidade" min="1" required>
+            </div>
+            <div>
+                <label for="pordagorjeta">Quantidade da  Gorjeta</label>
+                <select id="pordagorjeta" required>
+                <option value="0">Sem gorjeta</option>
+                <option value="0.10">10%</option>
+                <option value="0.15">15%</option>
+                <option value="0.20">20%</option>
+                </select>
+            </div>
+             <button type="submit">Calcular</button>
+
+        </form>
+        </section>
+       
+        <div id="valores">
+            <p id="valoresGorje">Total com gorjeta: R$ 0.00</p>
+            <p id="valorPorpessoa">Valor por pessoa: R$ 0.00</p>
+        </div>
+    </main>
+    <footer>
+        <p>Site bonzão treino desde 2026</p>
+    </footer>
+    <script src="calculargorje.js"></script>
+</body>
+</html>
